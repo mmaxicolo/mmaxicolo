@@ -23,4 +23,4 @@ Estudiante de 3.º año de **Ingeniería en Sistemas de Información en la UTN (
 
 - **[login-app](https://github.com/mmaxicolo/login-app)** — Aplicación Full-Stack de gestión de productos (CRUD) y autenticación con React 18 (Vite), Node.js, Express, JWT, bcryptjs, Zod y MongoDB/MySQL.
 - **[nextjs-docker-multistage](https://github.com/mmaxicolo/nextjs-docker-multistage)** — Contenedorización de una app Next.js con Docker multi-stage, Docker Compose y Nginx.
-- **[SSL_Colombatto_Maximo](https://github.com/mmaxicolo/SSL_Colombatto_Maximo)** & **[AyED](https://github.com/mmaxicolo/AyED)** — Proyectos universitarios en C y C++ (UTN FRBA): compiladores, algoritmos y estructuras de datos.
+- **[SSL_Colombatto_Maximo](https://github.com/mmaxicolo/SSL_Colombatto_Maximo)** — Proyectos universitarios en C y C++ (UTN FRBA): compiladores, algoritmos y estructuras de datos.
